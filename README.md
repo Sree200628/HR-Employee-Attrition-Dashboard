@@ -19,4 +19,4 @@ This dashboard analyzes employee attrition trends using Power BI.
 - Age Group Analysis
 
 ## Dashboard Preview
-(dashboard2.png)
+dashboard2.png
